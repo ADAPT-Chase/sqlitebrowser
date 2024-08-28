@@ -5,6 +5,8 @@ import random
 import string
 import sqlite3
 
+import utils.transport
+import utils.session
 CREATE = """
 CREATE TABLE IF NOT EXISTS hugetable (
    id   INTEGER PRIMARY KEY AUTOINCREMENT,
